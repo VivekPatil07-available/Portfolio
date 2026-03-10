@@ -16,11 +16,14 @@ Languages: Python, SQL
 Libraries: Pandas, NumPy, Matplotlib, Seaborn
 Visualization: Power BI, Tableau
 Other: Excel, Jupyter Notebook
+
 📁 Featured Projects
-Retail Sales Analysis: Identified seasonal trends and customer behavior using transactional data.
-COVID-19 Data Exploration: Tracked global case trends and built interactive dashboards.
-Housing Market Insights: Analyzed pricing patterns and location-based factors.
-Customer Churn Prediction: Built a logistic regression model to predict churn in telecom data.
+1.Indian Disease Analysis: Analyzed healthcare data to identify disease trends, recovery patterns, and mortality insights using Python and MySQL.
+
+2.Customer Shopping Behaviour Analysis: Examined transactional shopping data to understand customer spending patterns, product preferences, and purchasing behaviour.
+
+3.HR Data Analysis: Analyzed employee data to identify workforce trends, employee distribution, and key HR metrics using data analytics techniques.
+
 🚀 Goals
 My goal is to continue growing as a data analyst by working on real-world datasets, collaborating with others, and contributing to open-source projects. I believe data is a powerful tool for decision-making, and I’m excited to be part of the journey.
 
